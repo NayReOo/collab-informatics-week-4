@@ -13,8 +13,38 @@
           "preferredLanguage": "Thai"
         },
         "observations": [
-          { "code": "HR", "value": 118, "unit": "bpm" },
-          { "code": "TEMP", "value": 39.1, "unit": "°C" }
+          {
+            "code": "HR",
+            "value": 118,
+            "unit": "bpm"
+          },
+          {
+            "code": "TEMP",
+            "value": 39.1,
+            "unit": "°C"
+          }
+        ]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "Alex Morgan",
+        "ward": "General",
+        "condition": "Mild fever",
+        "contact": {
+          "phone": "555-0143",
+          "preferredLanguage": "English"
+        },
+        "allergies": [
+          "penicillin",
+          "latex"
+        ],
+        "observations": [
+          {
+            "code": "BP",
+            "value": 118,
+            "unit": "mmHg"
+          }
         ]
       }
     ]
